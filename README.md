@@ -13,6 +13,9 @@ API principal del **Salón de Estudio Colaborativo en Tiempo Real** (Mini-proyec
 - US-06: crear salas con ID único y listar solo las salas del usuario.
 - Protección 403: nadie puede ver ni modificar el perfil de otro usuario, ni modificar o eliminar una sala que no creó.
 
+**Sprint 4:**
+- TS-03 · US-09 · US-12: el video y el audio no pasan por esta API. La señalización WebRTC vive en `backend-realtime`; aquí queda documentada en Swagger (`/docs`, sección *Video y audio*). No hay endpoints nuevos.
+
 ## Producción
 
 | Recurso | URL |
