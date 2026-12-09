@@ -16,6 +16,9 @@ API principal del **Salón de Estudio Colaborativo en Tiempo Real** (Mini-proyec
 **Sprint 4:**
 - TS-03 · US-09 · US-12: el video y el audio no pasan por esta API. La señalización WebRTC vive en `backend-realtime`; aquí queda documentada en Swagger (`/docs`, sección *Video y audio*). No hay endpoints nuevos.
 
+**Sprint 5:**
+- US-13 · US-14: los estados de cámara y micrófono (`media:state`) y la pantalla compartida (`screen:state`, una persona a la vez por sala) viven en `backend-realtime`; aquí quedan documentados en Swagger (`/docs`, sección *Cámara, micrófono y pantalla compartida*). No hay endpoints nuevos.
+
 ## Producción
 
 | Recurso | URL |
